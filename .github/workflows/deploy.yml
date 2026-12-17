@@ -25,7 +25,7 @@ jobs:
       - name: Prepare site files
         run: |
           mkdir _site
-          cp index.html style.css main.js CNAME _site/
+          cp index.html style.css main.js CNAME favicon.png _site/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
